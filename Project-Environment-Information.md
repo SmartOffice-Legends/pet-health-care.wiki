@@ -1,14 +1,12 @@
-# Project Environment Information
-
-## Summary
+# Summary
 
 This document captures basic setup and environment information about the pet health data project.
 
-## Tools
+# Tools
 
 Which software and tools are going to be used and for which purpose? 
 
-## Dependencies
+# Dependencies
 
 Which frameworks and libraries are going to be used? 
 
@@ -18,7 +16,7 @@ Which frameworks and libraries are going to be used?
 - Karma 6.4.0
 - Jasmine 4.2.0
 
-## Accounts:
+# Accounts:
 
 - *Firebase* account: smartofficelegends@gmail.com: petHealthCare123!
 - *Google* account: smartofficelegends@gmail.com: petHealthCare123!
