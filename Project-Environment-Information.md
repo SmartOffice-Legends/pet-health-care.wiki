@@ -18,5 +18,5 @@ Which frameworks and libraries are going to be used?
 
 # Accounts:
 
-- *Firebase* account: smartofficelegends@gmail.com: petHealthCare123!
-- *Google* account: smartofficelegends@gmail.com: petHealthCare123!
+- *Firebase* account: smartofficelegends@gmail.com
+- *Google* account: smartofficelegends@gmail.com
