@@ -1,7 +1,5 @@
-## Boilerplate - folder structure created by Angular CLI
+Boilerplate - folder structure created by Angular CLI
 
-.
-└── src/
     ├── app/
     │   ├── core
     │   ├── data
@@ -20,9 +18,7 @@
     └── styles/
         └── styles.css (concatenated target stylesheet file)
 
-## Target folder structure in project 
-.
-└── src/
+Target folder structure in project 
     ├── app/
     │   ├── core/
     │   │   ├── guards
