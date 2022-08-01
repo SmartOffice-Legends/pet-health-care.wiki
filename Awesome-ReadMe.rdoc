@@ -1,0 +1,12 @@
+Emoji's Link
+https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md#warning
+
+Awesome GitHub Profile README
+https://github.com/abhisheknaiidu/awesome-github-profile-readme
+
+Awesome README 
+https://github.com/matiassingers/awesome-readme
+
+A beginner’s guide to writing a stunning GitHub profile readme.
+https://medium.com/theleanprogrammer/a-beginner-guide-to-writing-a-stunning-github-profile-readme-6ee0e211f5a8
+https://medium.com/swlh/create-awesome-git-readme-profile-84efa0bcda3b
