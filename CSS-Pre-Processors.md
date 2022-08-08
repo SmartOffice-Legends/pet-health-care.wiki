@@ -1,11 +1,14 @@
 # Popularity of Css Preprocessors Diagram : 
+
 ![image](https://user-images.githubusercontent.com/84964833/183413317-43fe55f0-42f2-43df-94da-c1546183a000.png)
 
-# GitHub SaSS & Less Statistics : 
+# GitHub SaSS & Less Statistics :
+
 ![image](https://user-images.githubusercontent.com/84964833/183413363-0312364e-2613-418e-b659-8df8219ebb36.png)
 
 
 # SASS
+
 * Variables start with $ sign.
 * Sass is written in Ruby, and originally it also needed Ruby to compile the code, which deterred many developers from using it.
 * The two most widely-used frontend frameworks, [Bootstrap](https://getbootstrap.com/)(4. version) and [Zurb ](https://foundation.zurb.com/)[Foundation](https://foundation.zurb.com/) are both written in Sass.
@@ -31,7 +34,7 @@
 * Stylus is written in Node.js so that developers can easily integrate it into their Node projects.
 * Some noteworthy frameworks written in Stylus are Basis and Kouto Swiss. Among the big companies using Stylus are – Accenture, HackerEarth, Coursera.
 
-## STYLUS Syntx Example
+## STYLUS Syntax Example
 ![image](https://user-images.githubusercontent.com/84964833/183412859-05984c29-ff5f-4973-a0bc-fc1d8f57d8a2.png)
 ![image](https://user-images.githubusercontent.com/84964833/183412893-b7ebf5fa-66d3-4d06-b383-4abd68857530.png)
 ![image](https://user-images.githubusercontent.com/84964833/183412913-0dce5fd7-fc3f-4376-8511-db05dc51ea52.png)
