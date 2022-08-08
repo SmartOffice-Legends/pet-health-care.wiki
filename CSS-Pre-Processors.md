@@ -1,11 +1,11 @@
-Popularity of Css Preprocessors Diagram : 
+# Popularity of Css Preprocessors Diagram : 
 ![image](https://user-images.githubusercontent.com/84964833/183413317-43fe55f0-42f2-43df-94da-c1546183a000.png)
 
-GitHub SaSS & Less Statistics : 
+# GitHub SaSS & Less Statistics : 
 ![image](https://user-images.githubusercontent.com/84964833/183413363-0312364e-2613-418e-b659-8df8219ebb36.png)
 
 
-# SaSS
+# SASS
 * Variables start with $ sign.
 * Sass is written in Ruby, and originally it also needed Ruby to compile the code, which deterred many developers from using it.
 * The two most widely-used frontend frameworks, [Bootstrap](https://getbootstrap.com/)(4. version) and [Zurb ](https://foundation.zurb.com/)[Foundation](https://foundation.zurb.com/) are both written in Sass.
