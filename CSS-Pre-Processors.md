@@ -1,5 +1,8 @@
-Popularity of Css Preprocessors Diagram : https://user-images.githubusercontent.com/84964833/182624712-3d2a43bf-3481-4830-acb7-f0f8c680d23a.png
-GitHub SaSS & Less Statistics : https://user-images.githubusercontent.com/84964833/182625083-e5b23988-502d-4700-9394-1e9743387a5b.png
+Popularity of Css Preprocessors Diagram : 
+![image] (https://user-images.githubusercontent.com/84964833/182624712-3d2a43bf-3481-4830-acb7-f0f8c680d23a.png)
+
+GitHub SaSS & Less Statistics : 
+![image] (https://user-images.githubusercontent.com/84964833/182625083-e5b23988-502d-4700-9394-1e9743387a5b.png)
 
 # SaSS
 * Variables start with $ sign.
@@ -8,7 +11,7 @@ GitHub SaSS & Less Statistics : https://user-images.githubusercontent.com/849648
 * There are several notable companies who use Sass in their production sites, for instance Airbnb, Kickstarter, Hubspot, Zapier, Freshbooks, and [many others](https://stackshare.io/sass/in-stacks).
 
 ## SaSS Syntax Example
-https://user-images.githubusercontent.com/84964833/182625621-5cc9c5cc-2efe-4268-867b-87c7b6c76478.png
+![image] (https://user-images.githubusercontent.com/84964833/182625621-5cc9c5cc-2efe-4268-867b-87c7b6c76478.png)
 
 # Less
 * Variables start with @ sign.
