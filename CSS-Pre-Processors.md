@@ -1,8 +1,9 @@
 Popularity of Css Preprocessors Diagram : 
-![image] (https://user-images.githubusercontent.com/84964833/182624712-3d2a43bf-3481-4830-acb7-f0f8c680d23a.png)
+![image](https://user-images.githubusercontent.com/84964833/183413317-43fe55f0-42f2-43df-94da-c1546183a000.png)
 
 GitHub SaSS & Less Statistics : 
-![image] (https://user-images.githubusercontent.com/84964833/182625083-e5b23988-502d-4700-9394-1e9743387a5b.png)
+![image](https://user-images.githubusercontent.com/84964833/183413363-0312364e-2613-418e-b659-8df8219ebb36.png)
+
 
 # SaSS
 * Variables start with $ sign.
@@ -11,9 +12,10 @@ GitHub SaSS & Less Statistics :
 * There are several notable companies who use Sass in their production sites, for instance Airbnb, Kickstarter, Hubspot, Zapier, Freshbooks, and [many others](https://stackshare.io/sass/in-stacks).
 
 ## SaSS Syntax Example
-![image] (https://user-images.githubusercontent.com/84964833/182625621-5cc9c5cc-2efe-4268-867b-87c7b6c76478.png)
+![image](https://user-images.githubusercontent.com/84964833/183413395-cc111836-ddf9-4687-a8b6-833f58b27925.png)
 
-# Less
+
+# LESS
 * Variables start with @ sign.
 * Bootstrap’s decision to move Bootstrap 4 from LESS to Sass was a huge hit to the popularity of LESS, although it still has a LESS distribution.
 * However, another popular framework called SEMANTIC UI is still written in LESS. Among the big companies using Sass are – Indiegogo, Patreon, and WeChat
@@ -21,6 +23,7 @@ GitHub SaSS & Less Statistics :
 ## LESS Syntax Example
 ![image](https://user-images.githubusercontent.com/84964833/183354296-52e9ee26-f94d-49db-bee6-219d9a8d22c0.png)
 ![image](https://user-images.githubusercontent.com/84964833/183354307-4a18e7d9-8150-4672-b389-c2dace756640.png)
+
 
 # STYLUS
 * Stylus does not use @ or $ symbols for defining variables. Instead, Stylus uses the assignment operators to indicate a variable declaration. (=)
